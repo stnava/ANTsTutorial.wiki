@@ -4,9 +4,15 @@
 
 ## Day 1 morning:  ANTs intro, registration, and template building
 
-* history of ANTs, ITK, personnel
-* github, source forge, asking questions, reporting bugs
-* ``dcm2nii``
+* Intro (slideshow)
+    * history of ANTs
+    * ITK
+    * developers
+* Logistics
+    * [github](https://github.com/stnava/ANTs)
+    * [sourceforge](https://sourceforge.net/projects/advants/) 
+    * How does one ask questions, report bugs?
+* [``dcm2niix``](https://github.com/rordenlab/dcm2niix/releases)
 * public data (NKI, IXI, etc. templates) on figshare
 * ITK SNAP (loading image data), discussion of image formats
 * finish set-up for people who haven’t installed everything
@@ -72,4 +78,3 @@
     * preprocess
     * show some network analysis
 * SCCAN tutorial
-
