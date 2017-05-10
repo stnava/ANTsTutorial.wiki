@@ -6,6 +6,7 @@
 
 * history of ANTs, ITK, personnel
 * github, source forge, asking questions, reporting bugs
+* ``dcm2nii``
 * public data (NKI, IXI, etc. templates) on figshare
 * ITK SNAP (loading image data), discussion of image formats
 * finish set-up for people who haven’t installed everything
