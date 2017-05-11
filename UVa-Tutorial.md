@@ -75,6 +75,6 @@
 ## Day 2 afternoon:  ANTsR advanced
 
 * fMRI processing
-    * preprocess
-    * show some network analysis
+    * tutorial:  https://github.com/ntustison/ANTsRfMRITutorial
 * SCCAN tutorial
+    * tutorial:  https://github.com/ntustison/BrianSccanTutorial
