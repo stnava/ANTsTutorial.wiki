@@ -49,7 +49,7 @@
 * segmentation 
     * Atropos (use antsAtroposN4 examples)
         * brain, example:  https://github.com/ntustison/antsAtroposN4Example
-        * lung,  example:  https://github.com/ntustison/LungAndLobeEstimationExample
+        * lung,  example:  https://github.com/ntustison/LungVentilationSegmentationExample
     * joint label fusion
         * brain, example:  https://github.com/ntustison/MalfLabelingExample
         * lung, example: https://github.com/ntustison/LungAndLobeEstimationExample
